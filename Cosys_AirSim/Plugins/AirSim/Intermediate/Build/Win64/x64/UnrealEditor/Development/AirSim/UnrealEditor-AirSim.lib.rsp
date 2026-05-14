@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-AirSim.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Intermediate\Build\Win64\x64\Cosys_AirSim1Editor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Module.AirSim.1.cpp.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Module.AirSim.2.cpp.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Module.AirSim.3.cpp.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Module.AirSim.4.cpp.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Module.AirSim.5.cpp.obj"
+"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\Default.rc2.res"
+/OUT:"D:\Himanshu\Explosion Localisation\UAV-and-Ground-Based-Blast-Localisation-Using-AudioVisual-Cues\Cosys_AirSim\Plugins\AirSim\Intermediate\Build\Win64\x64\UnrealEditor\Development\AirSim\UnrealEditor-AirSim.lib"

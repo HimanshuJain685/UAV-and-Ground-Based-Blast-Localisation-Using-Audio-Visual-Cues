@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\source\\airlib\\src\\vehicles\\multirotor\\api\\multirotorapibase.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\himanshu\\unrealprojects\\cosys_airsim\\intermediate\\build\\win64\\x64\\cosys_airsim1editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\airsim\\definitions.airsim.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

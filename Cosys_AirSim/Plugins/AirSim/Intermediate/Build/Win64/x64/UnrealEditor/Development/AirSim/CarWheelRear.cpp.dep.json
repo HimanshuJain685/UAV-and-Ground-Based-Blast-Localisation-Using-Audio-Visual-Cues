@@ -1,0 +1,31 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\source\\vehicles\\car\\carwheelrear.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\himanshu\\unrealprojects\\cosys_airsim\\intermediate\\build\\win64\\x64\\cosys_airsim1editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\airsim\\definitions.airsim.h",
+            "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\source\\vehicles\\car\\carwheelrear.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\plugins\\experimental\\chaosvehiclesplugin\\source\\chaosvehicles\\public\\chaosvehiclewheel.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\simplevehicle.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\vehicleutility.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\enginesystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\vehiclesystemtemplate.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\transmissionsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\suspensionsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\wheelsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\tiresystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\steeringsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\steeringutility.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\aerodynamicssystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\aerofoilsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\thrustsystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\source\\runtime\\experimental\\chaosvehicles\\chaosvehiclescore\\public\\arcadesystem.h",
+            "d:\\himanshu\\epic games\\ue_5.5\\engine\\plugins\\experimental\\chaosvehiclesplugin\\intermediate\\build\\win64\\unrealeditor\\inc\\chaosvehicles\\uht\\chaosvehiclewheel.generated.h",
+            "d:\\himanshu\\unrealprojects\\cosys_airsim\\plugins\\airsim\\intermediate\\build\\win64\\unrealeditor\\inc\\airsim\\uht\\carwheelrear.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
